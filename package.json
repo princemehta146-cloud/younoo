@@ -1,0 +1,12 @@
+{
+  "name": "younoo",
+  "version": "1.0.0",
+  "description": "Multiplayer 2D card game with UNO-style rules",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
